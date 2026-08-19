@@ -1,16 +1,23 @@
-# React + Vite
+HABIT TRACKER
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple habit tracker built with React and Tailwind CSS
 
-Currently, two official plugins are available:
+The idea is to track habits using a graph similar to GitHub's contribution graph. It has a dashboard and helps you to manage and check your activity easily.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Features:-
+    -Create and Manage Multiple Habits.
+    -Set Target and Unit.
+    -Choose a weekday for the habit to be active.
+    -Clean GitHub Style graph.
+    -Streak Counter based on completion.
+    -Edit and Delete Habits.
+    -Local Storage support.
+    -Responsive UI.
 
-## React Compiler
+-----------------------------------------------------------------------------------------------------------------------------------------
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Want to Run Locally?
 
-## Expanding the ESLint configuration
+Clone Repo first then in your Code Editor 
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+New Terminal -> cd habit-tracker -> npm i -> npm run dev -> Open The Local URL shown by Vite.
